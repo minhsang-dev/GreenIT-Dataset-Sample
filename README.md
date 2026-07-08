@@ -1,4 +1,5 @@
-# GreenIT: An Anonymized Sample Access Log Dataset
+# A Self-Calibrating Framework for Resource-Wasting Anomaly Detection at the Edge: Simulation and Empirical Testbed Evaluation
+
 
 This repository contains a sanitized, fully anonymized, and time-shifted sample of the web access log dataset used in the evaluation of **GreenIT**, a framework for sustainable, edge-based anomaly detection and mitigation.
 
@@ -49,9 +50,9 @@ If you use this dataset or find the GreenIT framework useful in your research, p
 
 ```bibtex
 @article{sangmn2026greenit,
-  title={GreenIT: Lightweight Edge-based Anomaly Detection and Energy-Efficient Mitigation},
+  title={A Self-Calibrating Framework for Resource-Wasting Anomaly Detection at the Edge: Simulation and Empirical Testbed Evaluation},
   author={Sang, M. N. and colleagues},
-  journal={Springer Journal of Grid Computing},
+  journal={Under Review},
   year={2026}
 }
 ```
